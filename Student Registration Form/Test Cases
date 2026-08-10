@@ -1,0 +1,51 @@
+Test Case 1
+
+Action:
+Enter name, email, phone number, gender, course, and address.
+
+Expected Output:
+All entered information should be accepted by the form.
+
+
+----------------------------------------
+
+Test Case 2
+
+Action:
+Leave the Full Name field empty and click Register.
+
+Expected Output:
+The browser should ask the user to fill in the required field.
+
+
+----------------------------------------
+
+Test Case 3
+
+Action:
+Enter an invalid email address.
+
+Expected Output:
+The browser should show an email validation message.
+
+
+----------------------------------------
+
+Test Case 4
+
+Action:
+Enter information and click Reset.
+
+Expected Output:
+The entered form information should be cleared.
+
+
+----------------------------------------
+
+Test Case 5
+
+Action:
+Select a course from the dropdown.
+
+Expected Output:
+The selected course should be displayed in the dropdown.
